@@ -1,0 +1,66 @@
+{
+  "timestamp_utc": "2026-12-01T15:24:09.619786+00:00",
+  "python": "3.8.13",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "checks": [
+    {
+      "name": "unit",
+      "arguments": [
+        "-m",
+        "pytest",
+        "tests",
+        "-q"
+      ],
+      "exit_code": 0
+    },
+    {
+      "name": "contact_physics",
+      "arguments": [
+        "scripts/test_tactile_physics.py"
+      ],
+      "exit_code": 0
+    },
+    {
+      "name": "libero_smoke",
+      "arguments": [
+        "scripts/smoke_libero.py"
+      ],
+      "exit_code": 2
+    },
+    {
+      "name": "doctor",
+      "arguments": [
+        "scripts/doctor.py"
+      ],
+      "exit_code": 2
+    },
+    {
+      "name": "sft_config",
+      "arguments": [
+        "scripts/train.py",
+        "--stage",
+        "sft",
+        "--world-size",
+        "8",
+        "--allow-provisional",
+        "--write-only"
+      ],
+      "exit_code": 0
+    },
+    {
+      "name": "dpo_config",
+      "arguments": [
+        "scripts/train.py",
+        "--stage",
+        "dpo",
+        "--pairs",
+        "2400",
+        "--world-size",
+        "8",
+        "--allow-provisional",
+        "--write-only"
+      ],
+      "exit_code": 0
+    }
+  ]
+}

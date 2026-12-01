@@ -1,0 +1,30 @@
+{
+  "status": "passed",
+  "backend": "intermediate_contact_heightfield",
+  "cases": [
+    {
+      "name": "no_contact",
+      "force_n": 0,
+      "max_depth_m": 0.0,
+      "centroid_x_m": 0.0
+    },
+    {
+      "name": "center",
+      "force_n": 0.9999999999999997,
+      "max_depth_m": 0.00044464029314935754,
+      "centroid_x_m": 0.0
+    },
+    {
+      "name": "offset",
+      "force_n": 0.9999999999999997,
+      "max_depth_m": 0.0004449834909051984,
+      "centroid_x_m": 0.004
+    },
+    {
+      "name": "strong",
+      "force_n": 3.0,
+      "max_depth_m": 0.0013339208794480731,
+      "centroid_x_m": 0.0
+    }
+  ]
+}

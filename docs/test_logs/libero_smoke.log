@@ -1,0 +1,5 @@
+{
+  "stage": 1,
+  "status": "failed",
+  "traceback": "Traceback (most recent call last):\n  File \"scripts/smoke_libero.py\", line 14, in main\n    env = LiberoEnv()\n  File \"C:\\Users\\lzy15\\Documents\\ChatGPT\\mujoco-\u590d\u523b\\vtla\\libero_env.py\", line 8, in __init__\n    configure()\n  File \"C:\\Users\\lzy15\\Documents\\ChatGPT\\mujoco-\u590d\u523b\\vtla\\bootstrap.py\", line 21, in configure\n    raise FileNotFoundError(\"Install pinned LIBERO first: \" + \", \".join(missing))\nFileNotFoundError: Install pinned LIBERO first: C:\\Users\\lzy15\\Documents\\ChatGPT\\mujoco-\u590d\u523b\\third_party\\LIBERO\\libero\\libero, C:\\Users\\lzy15\\Documents\\ChatGPT\\mujoco-\u590d\u523b\\third_party\\LIBERO\\libero\\libero\\bddl_files, C:\\Users\\lzy15\\Documents\\ChatGPT\\mujoco-\u590d\u523b\\third_party\\LIBERO\\libero\\libero\\init_files, C:\\Users\\lzy15\\Documents\\ChatGPT\\mujoco-\u590d\u523b\\third_party\\LIBERO\\libero\\libero\\assets\n"
+}

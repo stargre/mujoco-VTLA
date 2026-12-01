@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=61,<76"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mujoco-vtla"
+version = "0.1.0"
+description = "Independent VTLA reproduction with explicit MuJoCo adaptation"
+requires-python = ">=3.8"
+dependencies = ["numpy>=1.22.4,<2", "Pillow>=9,<11", "PyYAML>=6,<7"]
+
+[tool.setuptools.packages.find]
+include = ["vtla*"]
